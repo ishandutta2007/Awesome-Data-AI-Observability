@@ -55,75 +55,75 @@ The combined **Data & AI Observability** market is estimated at **$4.9B–$6.8B 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
+- **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub_Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
   Leading open-source LLM engineering and observability platform offering nested agent/chain traces, prompt management, cost/latency analytics, and LLM-as-a-judge evaluation.
 
-- **[MLflow (Tracing & Evaluate)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow (Tracing & Evaluate)](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Unified open-source ML/GenAI platform for model registry, end-to-end LLM trace spans, prompt evaluation, and experiment comparison.
 
-- **[Opik (Comet)](https://github.com/comet-ml/opik)** [![GitHub stars](https://img.shields.io/github/stars/comet-ml/opik?style=social&color=white)](https://github.com/comet-ml/opik/stargazers)  
+- **[Opik (Comet)](https://github.com/comet-ml/opik)** [![GitHub_Stars](https://img.shields.io/github/stars/comet-ml/opik?style=social&color=white)](https://github.com/comet-ml/opik/stargazers)  
   Open-source LLM evaluation and observability platform built for logging high-volume agent traces, running dataset experiments, and scoring hallucination/moderation metrics.
 
-- **[DeepEval](https://github.com/confident-ai/deepeval)** [![GitHub stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
+- **[DeepEval](https://github.com/confident-ai/deepeval)** [![GitHub_Stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
   Open-source LLM evaluation framework providing unit-test-style metrics for faithfulness, hallucination, contextual relevancy, and red-teaming.
 
-- **[Ragas](https://github.com/explodinggradients/ragas)** [![GitHub stars](https://img.shields.io/github/stars/explodinggradients/ragas?style=social&color=white)](https://github.com/explodinggradients/ragas/stargazers)  
+- **[Ragas](https://github.com/explodinggradients/ragas)** [![GitHub_Stars](https://img.shields.io/github/stars/explodinggradients/ragas?style=social&color=white)](https://github.com/explodinggradients/ragas/stargazers)  
   Popular open-source framework for evaluating Retrieval-Augmented Generation (RAG) pipelines across context recall, precision, and answer faithfulness.
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Enterprise open-source metadata, data quality, and lineage platform featuring built-in data profilers, column-level lineage graphs, and freshness/schema incident alerts.
 
-- **[YData Profiling](https://github.com/ydataai/ydata-profiling)** [![GitHub stars](https://img.shields.io/github/stars/ydataai/ydata-profiling?style=social&color=white)](https://github.com/ydataai/ydata-profiling/stargazers)  
+- **[YData Profiling](https://github.com/ydataai/ydata-profiling)** [![GitHub_Stars](https://img.shields.io/github/stars/ydataai/ydata-profiling?style=social&color=white)](https://github.com/ydataai/ydata-profiling/stargazers)  
   Standard open-source exploratory data analysis (EDA) and automated data quality profiling toolkit generating rich statistical HTML/JSON reports in one line of Python.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Extensible open-source metadata platform for data discovery, column-level lineage, data quality assertions, and governance across modern data stacks.
 
-- **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** [![GitHub stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers)  
+- **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** [![GitHub_Stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers)  
   Open-source AI observability and evaluation platform built on OpenTelemetry (`OpenInference`) for tracing LLM agents, debugging RAG retrieval, and running automated evals.
 
-- **[Great Expectations (GX Core)](https://github.com/great-expectations/great_expectations)** [![GitHub stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+- **[Great Expectations (GX Core)](https://github.com/great-expectations/great_expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
   Widely adopted open-source Python framework for defining, validating, and documenting data quality assertions ("Expectations") across pandas, Spark, and SQL warehouses.
 
-- **[Evidently AI](https://github.com/evidentlyai/evidently)** [![GitHub stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
+- **[Evidently AI](https://github.com/evidentlyai/evidently)** [![GitHub_Stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
   Open-source ML and LLM observability toolkit generating interactive reports and test suites for data drift, target drift, regression/classification quality, and text/RAG evaluation.
 
-- **[OpenLLMetry (Traceloop)](https://github.com/traceloop/openllmetry)** [![GitHub stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=social&color=white)](https://github.com/traceloop/openllmetry/stargazers)  
+- **[OpenLLMetry (Traceloop)](https://github.com/traceloop/openllmetry)** [![GitHub_Stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=social&color=white)](https://github.com/traceloop/openllmetry/stargazers)  
   Open-source set of OpenTelemetry extensions providing zero-code instrumentation for OpenAI, Anthropic, LangChain, LlamaIndex, and vector databases.
 
-- **[Helicone](https://github.com/Helicone/helicone)** [![GitHub stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers)  
+- **[Helicone](https://github.com/Helicone/helicone)** [![GitHub_Stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers)  
   Open-source LLM observability and AI gateway for logging requests, tracking token/cost usage, caching responses, and debugging agent latency.
 
-- **[Pandera](https://github.com/unionai-oss/pandera)** [![GitHub stars](https://img.shields.io/github/stars/unionai-oss/pandera?style=social&color=white)](https://github.com/unionai-oss/pandera/stargazers)  
+- **[Pandera](https://github.com/unionai-oss/pandera)** [![GitHub_Stars](https://img.shields.io/github/stars/unionai-oss/pandera?style=social&color=white)](https://github.com/unionai-oss/pandera/stargazers)  
   Expressive, type-safe runtime schema and statistical validation library for pandas, Polars, and PySpark DataFrames.
 
-- **[OpenLIT](https://github.com/openlit/openlit)** [![GitHub stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers)  
+- **[OpenLIT](https://github.com/openlit/openlit)** [![GitHub_Stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers)  
   OpenTelemetry-native GenAI and LLM observability platform with one-line instrumentation for LLMs, vector DBs, and GPU monitoring.
 
-- **[whylogs (WhyLabs)](https://github.com/whylabs/whylogs)** [![GitHub stars](https://img.shields.io/github/stars/whylabs/whylogs?style=social&color=white)](https://github.com/whylabs/whylogs/stargazers)  
+- **[whylogs (WhyLabs)](https://github.com/whylabs/whylogs)** [![GitHub_Stars](https://img.shields.io/github/stars/whylabs/whylogs?style=social&color=white)](https://github.com/whylabs/whylogs/stargazers)  
   Lightweight, zero-configuration open-source statistical profiling library generating mergeable data profiles to detect drift in streaming and batch ML pipelines.
 
-- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
+- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
   CNCF/LF AI & Data open standard for collecting and analyzing operational metadata and dataset/column lineage across Airflow, Spark, dbt, Flink, and Dagster.
 
-- **[Alibi Detect (Seldon)](https://github.com/SeldonIO/alibi-detect)** [![GitHub stars](https://img.shields.io/github/stars/SeldonIO/alibi-detect?style=social&color=white)](https://github.com/SeldonIO/alibi-detect/stargazers)  
+- **[Alibi Detect (Seldon)](https://github.com/SeldonIO/alibi-detect)** [![GitHub_Stars](https://img.shields.io/github/stars/SeldonIO/alibi-detect?style=social&color=white)](https://github.com/SeldonIO/alibi-detect/stargazers)  
   Open-source Python library focused on outlier, adversarial, and drift detection across tabular, image, text, and time-series machine learning workloads.
 
-- **[Soda Core](https://github.com/sodadata/soda-core)** [![GitHub stars](https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white)](https://github.com/sodadata/soda-core/stargazers)  
+- **[Soda Core](https://github.com/sodadata/soda-core)** [![GitHub_Stars](https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white)](https://github.com/sodadata/soda-core/stargazers)  
   Open-source Python library and CLI using human-readable YAML (`SodaCL`) to run automated data quality checks, schema validations, and freshness rules across SQL engines.
 
-- **[Elementary (dbt Package & CLI)](https://github.com/elementary-data/elementary)** [![GitHub stars](https://img.shields.io/github/stars/elementary-data/elementary?style=social&color=white)](https://github.com/elementary-data/elementary/stargazers)  
+- **[Elementary (dbt Package & CLI)](https://github.com/elementary-data/elementary)** [![GitHub_Stars](https://img.shields.io/github/stars/elementary-data/elementary?style=social&color=white)](https://github.com/elementary-data/elementary/stargazers)  
   Open-source dbt-native data observability toolkit capturing dbt artifacts, running statistical volume/freshness/distribution anomaly tests, and generating HTML/Slack reports.
 
-- **[Marquez](https://github.com/MarquezProject/marquez)** [![GitHub stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
+- **[Marquez](https://github.com/MarquezProject/marquez)** [![GitHub_Stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
   Reference open-source metadata server and UI for OpenLineage providing real-time lineage graph exploration, job run history, and dataset schema evolution tracking.
 
-- **[NannyML](https://github.com/NannyML/nannyml)** [![GitHub stars](https://img.shields.io/github/stars/NannyML/nannyml?style=social&color=white)](https://github.com/NannyML/nannyml/stargazers)  
+- **[NannyML](https://github.com/NannyML/nannyml)** [![GitHub_Stars](https://img.shields.io/github/stars/NannyML/nannyml?style=social&color=white)](https://github.com/NannyML/nannyml/stargazers)  
   Open-source Python library specializing in post-deployment ML performance estimation (`CBPE` / `DLE`) when ground-truth labels are delayed or unavailable.
 
-- **[PyDeequ (AWS)](https://github.com/awslabs/python-deequ)** [![GitHub stars](https://img.shields.io/github/stars/awslabs/python-deequ?style=social&color=white)](https://github.com/awslabs/python-deequ/stargazers)  
+- **[PyDeequ (AWS)](https://github.com/awslabs/python-deequ)** [![GitHub_Stars](https://img.shields.io/github/stars/awslabs/python-deequ?style=social&color=white)](https://github.com/awslabs/python-deequ/stargazers)  
   Open-source Python/Apache Spark library built by AWS for running scalable unit tests, constraint verification, and anomaly detection on billion-row data lake tables.
 
 ---
@@ -158,4 +158,4 @@ If you find this curated list helpful, please consider:
 ## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-- Pricing, valuations, and star counts are based on publicly available data and may change over time.
+- Pricing, valuations, and Stars_Counts are based on publicly available data and may change over time.
