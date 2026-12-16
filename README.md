@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Lakehouse Monitoring & AI Observability](https://databricks.com)**  
-
-  Unified data and ML/LLM monitoring built directly into the Databricks Data Intelligence Platform, tracking table quality, statistical drift, and Unity Catalog lineage.
-
-
-
-- **[Monte Carlo](https://montecarlodata.com)**  
-
-  Enterprise Data + AI Observability platform providing automated anomaly detection across freshness, volume, schema, distribution, and end-to-end field-level lineage.
-
-
-
-- **[Arize AI (Arize AX)](https://arize.com)**  
-
-  Full-lifecycle AI observability and LLM evaluation platform uniting embedding drift visualization, agent trace debugging, prompt experimentation, and root-cause analysis.
-
-
-
-- **[Fiddler AI](https://fiddler.ai)**  
-
-  Enterprise AI Observability and Guardrails platform delivering real-time model performance monitoring, explainable AI (XAI), fairness auditing, and LLM safety protection.
-
-
-
-- **[WhyLabs](https://whylabs.ai)**  
-
-  Privacy-preserving AI and data observability platform powered by `whylogs` statistical profiling to detect data drift, model degradation, and LLM prompt injection/toxicity.
-
-
-
-- **[Acceldata](https://acceldata.io)**  
-
-  Enterprise Data Observability Cloud uniting compute/spend intelligence, multi-pipeline data reliability, schema reconciliation, and vector/AI data readiness.
-
-
-
-- **[IBM Databand](https://ibm.com)**  
-
-  Continuous data pipeline observability platform catching broken Airflow, Spark, dbt, and warehouse jobs early through metadata telemetry and SLA alerting.
-
-
-
-- **[Soda Cloud](https://soda.io)**  
-
-  Collaborative data quality and observability platform pairing declarative SodaCL checks with machine-learning anomaly detection and self-service incident workflows.
-
-
-
-- **[Elementary Cloud](https://elementary-data.com)**  
-
-  dbt-native data observability platform providing automated anomaly detection, test result visualization, column lineage, and Slack/Teams incident routing.
-
-
-
-- **[Bigeye](https://bigeye.com)**  
-
-  Enterprise data observability platform combining automated ML-tuned data quality thresholds, root-cause lineage, and pipeline reliability monitoring across hybrid warehouses.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[IBM Databand](https://ibm.com)** | Continuous data pipeline observability platform catching broken Airflow, Spark, dbt, and warehouse jobs early through metadata telemetry and SLA alerting. | Starts at **$450/month** (Essentials tier covering initial Resource Units/monitored pipelines) | **30-day free trial** for data observability & integration features | **~$240B–$255B** market cap (~$67.5B–$70B annual revenue) |
+| **[Databricks Lakehouse Monitoring & AI Observability](https://databricks.com)** | Unified data and ML/LLM monitoring built directly into the Databricks Data Intelligence Platform, tracking table quality, statistical drift, and Unity Catalog lineage. | Starts at **$0.15/DBU** (Jobs Classic; Serverless SQL $0.22–$0.70/DBU; Lakehouse Monitoring applies a 2x serverless DBU multiplier) | **14- to 28-day free trial** on pay-as-you-go tiers (underlying cloud VM costs apply) + limited *Community Edition* | **$190B** valuation ($7B+ annual revenue run-rate) |
+| **[Monte Carlo](https://montecarlodata.com)** | Enterprise Data + AI Observability platform providing automated anomaly detection across freshness, volume, schema, distribution, and end-to-end field-level lineage. | Starts at **~$25,000–$50,000/year** (credit-based consumption; mid-market $60K–$120K+/yr) | **14- to 28-day guided POC** on a controlled subset of tables (no self-serve free tier) | **$1.6B** valuation ($200M+ raised) |
+| **[Arize AI (Arize AX)](https://arize.com)** | Full-lifecycle AI observability and LLM evaluation platform uniting embedding drift visualization, agent trace debugging, prompt experimentation, and root-cause analysis. | Starts at **$50/month** (AX Pro: 50K trace spans/mo, 10 GB storage, 30-day retention) | **Free forever (AX Free):** 25,000 trace spans/mo, 1 GB ingestion/mo, 15-day retention, unlimited users | **$915M** acquisition valuation by Dynatrace (~$27M–$45M est. ARR) |
+| **[Acceldata](https://acceldata.io)** | Enterprise Data Observability Cloud uniting compute/spend intelligence, multi-pipeline data reliability, schema reconciliation, and vector/AI data readiness. | Starts at **$5,000–$10,000/year** (modular AWS Marketplace base tiers; full enterprise $100K+/yr) | **30-day free trial** for select Cost Optimization / Data Observability tiers | **~$350M–$360M** est. valuation (~$45M est. ARR) |
+| **[Bigeye](https://bigeye.com)** | Enterprise data observability platform combining automated ML-tuned data quality thresholds, root-cause lineage, and pipeline reliability monitoring across hybrid warehouses. | Starts at **$25,000+/year** (custom enterprise subscription via sales/AWS Marketplace) | **Guided POC** tailored to your data stack (no self-serve free trial or free tier) | **~$180M** Series B valuation (~$7.2M est. ARR) |
+| **[Fiddler AI](https://fiddler.ai)** | Enterprise AI Observability and Guardrails platform delivering real-time model performance monitoring, explainable AI (XAI), fairness auditing, and LLM safety protection. | Starts at **$0.002/trace** (Developer Plan; Enterprise via custom quote) | **Free forever tier** with core real-time guardrails (hallucination, toxicity, PII/PHI, prompt injection) | **~$125M–$250M+** est. valuation (~$1M–$31M est. revenue) |
+| **[Elementary Cloud](https://elementary-data.com)** | dbt-native data observability platform providing automated anomaly detection, test result visualization, column lineage, and Slack/Teams incident routing. | Starts at **$650/month** (historical Starter tier; Essentials $1,600/mo; AWS Marketplace enterprise ~$120K/yr) | **30-day free trial** with Essentials/Scale-level features (no ongoing cloud free tier; Apache 2.0 OSS CLI available) | **~$40M–$45M** acquisition valuation by Boomi (~$3.4M–$4.3M est. ARR) |
+| **[WhyLabs](https://whylabs.ai)** | Privacy-preserving AI and data observability platform powered by `whylogs` statistical profiling to detect data drift, model degradation, and LLM prompt injection/toxicity. | Starts at **$125/month** (Expert Plan: 5 users, 10 projects, 100M predictions/mo) | **Free forever (Starter):** 200 features/project, 5 segments/project, 10M predictions/mo, daily monitoring | **~$40M** Series A valuation (~$10M–$22M est. revenue) |
+| **[Soda Cloud](https://soda.io)** | Collaborative data quality and observability platform pairing declarative SodaCL checks with machine-learning anomaly detection and self-service incident workflows. | Starts at **$750/month** (Team Plan, ~$9,000/yr, unlimited users, SPU-based) | **Free forever:** up to 3 production datasets, pipeline testing & alerting + **14-day free trial** for paid tiers | **$27.9M** total funding (private valuation undisclosed) |
 
 
 
